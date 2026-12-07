@@ -260,8 +260,8 @@ body { background: var(--bg); }
 .kofi-supporters ul { display: flex; flex-wrap: wrap; gap: .4rem .6rem; margin: 0; padding: 0; list-style: none; }
 .kofi-supporters li { max-width: 100%; overflow-wrap: anywhere; padding: .2rem .65rem; border-radius: .5rem; background: #493347; color: #fff1f4; }
 
-/* 中文首页主标题单行显示（2026-12-07 RAY 定：手机桌面都改成一行） */
-html[lang="zh-CN"] .hero-copy h1 { max-width: none; white-space: nowrap; font-size: clamp(1.55rem, 3.9vw, 3.1rem); }
+/* 中文首页主标题两行显示、每行不换行（2026-12-07 RAY 定：第一行浏览器直连，第二行刷机与中文写频） */
+html[lang="zh-CN"] .hero-copy h1 { max-width: none; font-size: clamp(3rem, 5.5vw, 5.3rem); }
 @media (max-width: 760px) {
   html[lang="zh-CN"] .hero-layout { grid-template-columns: 1fr; }
 }
