@@ -259,3 +259,9 @@ body { background: var(--bg); }
 .kofi-supporters h3 { margin: 0 0 .6rem; color: #fff1f4; font-size: 1rem; }
 .kofi-supporters ul { display: flex; flex-wrap: wrap; gap: .4rem .6rem; margin: 0; padding: 0; list-style: none; }
 .kofi-supporters li { max-width: 100%; overflow-wrap: anywhere; padding: .2rem .65rem; border-radius: .5rem; background: #493347; color: #fff1f4; }
+
+/* 中文首页主标题单行显示（2026-12-07 RAY 定：手机桌面都改成一行） */
+html[lang="zh-CN"] .hero-copy h1 { max-width: none; white-space: nowrap; font-size: clamp(1.55rem, 3.9vw, 3.1rem); }
+@media (max-width: 760px) {
+  html[lang="zh-CN"] .hero-layout { grid-template-columns: 1fr; }
+}
