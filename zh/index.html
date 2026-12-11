@@ -75,9 +75,39 @@
 			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.11-8a4abb7f.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.11-8a4abb7f.bin" download>下载全数字版 .bin ↓</a>
 			<div>
 				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.11-8a4abb7f.json">清单 JSON</a>
-				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/releases/tag/v2026.12.06-6a459d9f">更新日志</a>
+				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/commits/main">更新日志</a>
 			</div>
 		</div>
+	</div>
+	<style>
+	.fw-changelog { margin-top: 16px; padding: clamp(16px, 3vw, 25px); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+	.fw-changelog h3 { display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 0.86rem; margin: 0 0 14px; }
+	.fw-changelog-note { color: var(--muted); font-weight: 400; }
+	.fw-changelog ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+	.fw-changelog li { position: relative; padding-inline-start: 20px; border-inline-start: 2px solid var(--border); }
+	.fw-changelog li::before { content: ""; position: absolute; inset-inline-start: -6px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+	.fw-changelog li:first-child::before { box-shadow: 0 0 0 3px var(--accent-soft); }
+	.fw-changelog-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 3px; }
+	.fw-changelog-head code { font-size: 0.85rem; font-weight: 700; }
+	.fw-changelog-tag { font-size: 0.72rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 8px; }
+	.fw-changelog p { margin: 0; font-size: 0.9rem; line-height: 1.6; }
+	</style>
+	<div class="fw-changelog">
+		<h3><span class="release-dot" aria-hidden="true"></span>更新内容 <span class="fw-changelog-note">最近 3 版</span></h3>
+		<ol>
+			<li>
+				<div class="fw-changelog-head"><code>2026.12.11-8a4abb7f</code><span class="fw-changelog-tag">最新</span></div>
+				<p>修复 P25 Phase 2 语音过早超时的问题，新收到的语音不会再被误判超时而断掉；换台完成后再启动重调计时。</p>
+			</li>
+			<li>
+				<div class="fw-changelog-head"><code>2026.12.11-8fa5d665</code></div>
+				<p>实验性高斯 D-STAR 发射：加入发射功能，修正 CPS 字段显示，并在正式版里启用。</p>
+			</li>
+			<li>
+				<div class="fw-changelog-head"><code>2026.12.11-d5825214</code></div>
+				<p>新增硬件辅助 FM 频率复制功能；没有扫描工具的构建里不显示该功能。</p>
+			</li>
+		</ol>
 	</div>
 </section>
 
