@@ -65,16 +65,16 @@
 	<div class="release-card">
 		<div>
 			<h2 id="served-firmware"><span class="release-dot" aria-hidden="true"></span>当前集成的本地中文固件</h2>
-			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.20-06a701c1-zh-chname</code></p>
+			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.21-96005ff6-zh-chname</code></p>
 		</div>
 		<dl class="release-meta">
-			<div><dt>固件体积</dt><dd id="fw-size">809084 B</dd></div>
-			<div><dt>SHA-256</dt><dd><code id="fw-sha256">f15b8c6e678d71773e735d86362cfcf640a26205e4163bb1e0d5d78e9370d626</code></dd></div>
+			<div><dt>固件体积</dt><dd id="fw-size">809088 B</dd></div>
+			<div><dt>SHA-256</dt><dd><code id="fw-sha256">d4aedc1083fff60b315a49a372b1ef788309bd15a29e379d49724851d104b64e</code></dd></div>
 		</dl>
 		<div class="release-links">
-			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.20-06a701c1.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.20-06a701c1.bin" download>下载全数字版 .bin ↓</a>
+			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.21-96005ff6.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.21-96005ff6.bin" download>下载全数字版 .bin ↓</a>
 			<div>
-				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.20-06a701c1.json">清单 JSON</a>
+				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.21-96005ff6.json">清单 JSON</a>
 				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/commits/main">更新日志</a>
 			</div>
 		</div>
@@ -96,16 +96,16 @@
 		<h3><span class="release-dot" aria-hidden="true"></span>更新内容 <span class="fw-changelog-note">最近 3 版</span></h3>
 		<ol>
 			<li>
-				<div class="fw-changelog-head"><code>2026.12.20-06a701c1</code><span class="fw-changelog-tag">最新</span></div>
+				<div class="fw-changelog-head"><code>2026.12.21-96005ff6</code><span class="fw-changelog-tag">最新</span></div>
+				<p>备份更稳妥：串口写入不完整时直接报错停止，避免生成不完整的备份文件。</p>
+			</li>
+			<li>
+				<div class="fw-changelog-head"><code>2026.12.20-06a701c1</code></div>
 				<p>NXDN 与 dPMR 接收改用各自标准规定的根升余弦加逆 sinc 滤波，替代原来的通用低通滤波。</p>
 			</li>
 			<li>
 				<div class="fw-changelog-head"><code>2026.12.20-ec37333f</code></div>
 				<p>联系人可原地改名；POCSAG 可按 RIC 过滤接收；附 P25 控制信道排障流程。</p>
-			</li>
-			<li>
-				<div class="fw-changelog-head"><code>2026.12.20-d558a621</code></div>
-				<p>NXDN 扰频：通话中密钥变更后自动刷新解扰，并显示发射就绪状态；打包版 CPS 在 NXDN 与 NXDN-S 之间切换时保留信道射频参数，改密钥编号只更新对应信道。</p>
 			</li>
 		</ol>
 	</div>
