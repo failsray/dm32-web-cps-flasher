@@ -65,16 +65,16 @@
 	<div class="release-card">
 		<div>
 			<h2 id="served-firmware"><span class="release-dot" aria-hidden="true"></span>当前集成的本地中文固件</h2>
-			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.22-b59bcb81-zh-chname</code></p>
+			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.22-1d8c812f-zh-chname</code></p>
 		</div>
 		<dl class="release-meta">
-			<div><dt>固件体积</dt><dd id="fw-size">809244 B</dd></div>
-			<div><dt>SHA-256</dt><dd><code id="fw-sha256">03488c9ea890569b86c4f39d7cde92c51780a6d4f1daa812e28b3dc59bf088eb</code></dd></div>
+			<div><dt>固件体积</dt><dd id="fw-size">809784 B</dd></div>
+			<div><dt>SHA-256</dt><dd><code id="fw-sha256">f48c2677303f7f58bf3772be29635c3c9d5889897757a488f219136482bbc9e0</code></dd></div>
 		</dl>
 		<div class="release-links">
-			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.22-b59bcb81.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.22-b59bcb81.bin" download>下载全数字版 .bin ↓</a>
+			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.22-1d8c812f.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.22-1d8c812f.bin" download>下载全数字版 .bin ↓</a>
 			<div>
-				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.22-b59bcb81.json">清单 JSON</a>
+				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.22-1d8c812f.json">清单 JSON</a>
 				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/commits/main">更新日志</a>
 			</div>
 		</div>
@@ -96,16 +96,16 @@
 		<h3><span class="release-dot" aria-hidden="true"></span>更新内容 <span class="fw-changelog-note">最近 3 版</span></h3>
 		<ol>
 			<li>
-				<div class="fw-changelog-head"><code>2026.12.22-b59bcb81</code><span class="fw-changelog-tag">最新</span></div>
+				<div class="fw-changelog-head"><code>2026.12.22-1d8c812f</code><span class="fw-changelog-tag">最新</span></div>
+				<p>M17 与 D-STAR 新增麦克风自动增益（Mic AGC，与 DMR 共用设置，可在设置中开启以均衡发射音量、限制峰值），并修正 D-STAR 的 C1 奇偶校验。</p>
+			</li>
+			<li>
+				<div class="fw-changelog-head"><code>2026.12.22-b59bcb81</code></div>
 				<p>VFO、信道编辑器与打包版 CPS 新增 TETRA TMO/DMO 原生支持，当前为仅接收、禁止发射。</p>
 			</li>
 			<li>
 				<div class="fw-changelog-head"><code>2026.12.21-3ed76505</code></div>
 				<p>新增 TETRA 接收（移植自 M17Forge，可选开启）与 Bubbles 视图，修正 D-STAR 的 RF-B 驱动；WIRES-X 查找节点回复可解出八重洲机型代码与位置字段。</p>
-			</li>
-			<li>
-				<div class="fw-changelog-head"><code>2026.12.21-96005ff6</code></div>
-				<p>备份更稳妥：串口写入不完整时直接报错停止，避免生成不完整的备份文件。</p>
 			</li>
 		</ol>
 	</div>
