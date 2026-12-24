@@ -65,16 +65,16 @@
 	<div class="release-card">
 		<div>
 			<h2 id="served-firmware"><span class="release-dot" aria-hidden="true"></span>当前集成的本地中文固件</h2>
-			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.24-0ec001cf-zh-chname</code></p>
+			<p class="release-name">NXDN-P25-DM32 <code id="fw-version">2026.12.24-849bdde0-zh-chname</code></p>
 		</div>
 		<dl class="release-meta">
-			<div><dt>固件体积</dt><dd id="fw-size">820656 B</dd></div>
-			<div><dt>SHA-256</dt><dd><code id="fw-sha256">153946a7b75a20273829b1845d7825ae4a4304220facc0b476d6a33d5540c634</code></dd></div>
+			<div><dt>固件体积</dt><dd id="fw-size">820592 B</dd></div>
+			<div><dt>SHA-256</dt><dd><code id="fw-sha256">19fd9b658633687e0a3d39a2bbf68aa24c4f8f1a17abe0b3743a374dcfaebade</code></dd></div>
 		</dl>
 		<div class="release-links">
-			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.24-0ec001cf.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.24-0ec001cf.bin" download>下载全数字版 .bin ↓</a>
+			<a class="btn" id="fw-image" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.24-849bdde0.bin" download>下载中文信道名版 .bin <span aria-hidden="true">↓</span></a> <a class="btn btn-quiet" href="../firmware/dm32/rfoundry-dm32-zh-full-2026.12.24-849bdde0.bin" download>下载全数字版 .bin ↓</a>
 			<div>
-				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.24-0ec001cf.json">清单 JSON</a>
+				<a id="fw-manifest" href="../firmware/dm32/rfoundry-dm32-zh-chname-2026.12.24-849bdde0.json">清单 JSON</a>
 				<a id="fw-notes" href="https://github.com/donttellmeimcute/DM32-nxdn-p25/commits/main">更新日志</a>
 			</div>
 		</div>
@@ -96,16 +96,16 @@
 		<h3><span class="release-dot" aria-hidden="true"></span>更新内容 <span class="fw-changelog-note">最近 3 版</span></h3>
 		<ol>
 			<li>
-				<div class="fw-changelog-head"><code>2026.12.24-0ec001cf</code><span class="fw-changelog-tag">最新</span></div>
+				<div class="fw-changelog-head"><code>2026.12.24-849bdde0</code><span class="fw-changelog-tag">最新</span></div>
+				<p>写频（CPS）会话之间保留 BP 分配和受保护的 EP 按键设置，不再丢失；区域名称改用固件支持的字形显示。</p>
+			</li>
+			<li>
+				<div class="fw-changelog-head"><code>2026.12.24-0ec001cf</code></div>
 				<p>批量修改区域成员时改为先暂存、确认后再生效，避免误改；同时保留重叠的 DTMF 点按操作，不再被吞掉。</p>
 			</li>
 			<li>
 				<div class="fw-changelog-head"><code>2026.12.23-e074a13c</code></div>
 				<p>FM 自动频率控制与双守电平表改进；群组目标按模式路由、接收时显示频率，RDS 文本与电台标识更稳定，告警时保持 AUTO 接收。整合接收机与算术改进，信号工具 iMet 换算更新，NXDN 绿灯只用于实际播放的呼叫；新增可选 DMR 接收日志，并说明双守冲突。</p>
-			</li>
-			<li>
-				<div class="fw-changelog-head"><code>2026.12.23-62e6c185</code></div>
-				<p>修复 TETRA 与开机图的内存冲突、恢复 TETRA 并补全 440–470 MHz 搜索范围；FM 快速静噪改为按信道保存，首页可显示 YSF 区域位置。Capacity Plus 静止信道不再误报注册中；POCSAG 可选择速率，收到寻呼时给出提示。</p>
 			</li>
 		</ol>
 	</div>
